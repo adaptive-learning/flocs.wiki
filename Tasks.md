@@ -1,7 +1,8 @@
 ## Task fixture
 
 Tasks are defined in `practice/fixtures/tasks.xml`.
-Changes can be transferred from the fixture to the DB using `make load-tasks` command.
+
+Changes can be transferred from the fixture to the DB using `make db-load-data` command.
 
 ## Fixture format
 
