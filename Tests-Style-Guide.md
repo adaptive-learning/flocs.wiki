@@ -8,4 +8,22 @@
 * Divide tests to more describe blocks
 * use `make test-frontend` to run tests
 
+### Testing filter
+    describe('Testing the specified filter', function() {
+
+     // load the angular module, which contains the filter
+     beforeEach( module('moduleName'));
+
+     it('Bief description of test',
+         // IMPORTANT: append 'Filter' to the name of the filter
+         inject(function(nameOfFilterFilter) {
+       // prepare data
+       var variable1 = 4;
+       var variable2 = 5;
+       expect(nameOfFilterFilter(variable1, variable2)).toBe(variable1 * variable2);
+     }));
+    });
+
+
 ## Backend tests
+TBA
