@@ -4,7 +4,7 @@
    Return list of IDs of all tasks.
 
 * `api/tasks/get-task/:taskId`
-   Return task with given `taskId`. Example of returned task:
+   Returns task with given `taskId`. Example of returned task:
 
 ```json
 {
@@ -25,12 +25,12 @@
     }
   },
   "workspace-settings": {
-    "toolbox": "list of blocks names"
+    "toolbox":  ["maze_move_forward", "maze_turn_left", "maze_turn_right"]
   }
 }
 ```
 ## Practice
 
-* `api/practice/next-task`
+* `api/practice/next-task` Returns next task for user in the current session.
 
-* `api/practice/task-result`
+* `api/practice/task-result` Posts results for a task done by the user in the current session.
