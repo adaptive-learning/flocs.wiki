@@ -3,7 +3,7 @@
 * `api/tasks/get-ids`
    Return list of IDs of all tasks.
 
-* `api/tasks/get-task/:taskId`
+* `api/tasks/get-task/{taskId}`
    Returns task with given `taskId`. Example of returned task:
 
 ```json
