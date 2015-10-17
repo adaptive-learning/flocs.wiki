@@ -4,6 +4,8 @@ Tasks are defined in `practice/fixtures/tasks.xml`.
 
 Changes can be transferred from the fixture to the DB using `make db-load-data` command.
 
+You can preview tasks on `http://localhost:8000/task-preview` url (after calling `./manage.py gruntserver`).
+
 ## Fixture format
 
 ```xml
