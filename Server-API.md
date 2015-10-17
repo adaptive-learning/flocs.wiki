@@ -1,10 +1,14 @@
 ## Tasks
 
-* `api/tasks/get-ids`
-   Return an object with a list of IDs of all tasks, e.g. `{"ids": [1, 2, 3]}`.
+#### `api/tasks/get-ids`
 
-* `api/tasks/get-task/{taskId}`
-   Returns task with given `taskId`. Example of returned task:
+Return an object with a list of IDs of all tasks, e.g. `{"ids": [1, 2, 3]}`.
+
+======
+
+#### `api/tasks/get-task/{taskId}`
+
+Returns task with given `taskId`. Example of returned task:
 
 ```json
 {
@@ -29,8 +33,17 @@
   }
 }
 ```
+
+======
+
 ## Practice
 
-* `api/practice/next-task` Returns next task for user in the current session.
+#### `api/practice/next-task`
 
-* `api/practice/task-result` Posts results for a task done by the user in the current session.
+Returns next task for user in the current session.
+
+======
+
+#### `api/practice/task-result`
+
+Posts results for a task done by the user in the current session.
