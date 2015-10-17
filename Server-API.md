@@ -1,7 +1,7 @@
 ## Tasks
 
 * `api/tasks/get-ids`
-   Return list of IDs of all tasks.
+   Return an object with a list of IDs of all tasks, e.g. `{"ids": [1, 2, 3]}`.
 
 * `api/tasks/get-task/{taskId}`
    Returns task with given `taskId`. Example of returned task:
