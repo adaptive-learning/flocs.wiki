@@ -83,3 +83,4 @@ Example:
   "toolbox": ["maze_move_forward", "maze_turn_left", "maze_turn_right"]
 }
 ```
+[List of blocks and categories](../Blocks)
