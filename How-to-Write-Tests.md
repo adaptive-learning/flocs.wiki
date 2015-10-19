@@ -32,5 +32,53 @@
 * Place the test file in the same directory as the tested file.
 * Read [introduction to writing and running tests in Django](https://docs.djangoproject.com/en/1.8/topics/testing/overview/).
 * For motivation for automated testing and examples of some tests, see [Django tutorial 05](https://docs.djangoproject.com/en/1.8/intro/tutorial05/).
-* For testing of views, testing with live server, fixture loading, skipping tests and more see [Django testing tools](https://docs.djangoproject.com/en/1.8/topics/testing/tools/)
+* For testing of views, testing with live server, fixture loading, skipping tests and more see [Django testing tools](https://docs.djangoproject.com/en/1.8/topics/testing/tools/).
 * Use `make test-backend` to run all backend tests. (If you want to run just some test, you will need `./manage.py test` command.)
+
+
+### Testing models
+
+Example from documentation:
+
+```python
+from django.test import TestCase
+from myapp.models import Animal
+
+class AnimalTestCase(TestCase):
+    def setUp(self):
+        Animal.objects.create(name="lion", sound="roar")
+        Animal.objects.create(name="cat", sound="meow")
+
+    def test_animals_can_speak(self):
+        """Animals that can speak are correctly identified"""
+        lion = Animal.objects.get(name="lion")
+        cat = Animal.objects.get(name="cat")
+        self.assertEqual(lion.speak(), 'The lion says "roar"')
+        self.assertEqual(cat.speak(), 'The cat says "meow"')
+```
+
+You can load data for testing from fixtures (but make sure these are special fixtures for testing only, so they are not changing over time).
+
+```python
+from django.test import TestCase
+from myapp.models import Animal
+
+class AnimalTestCase(TestCase):
+    fixtures = ['test_mammals', 'test_birds']
+
+    def setUp(self):
+        # Test definitions as before.
+        call_setup_methods()
+
+    def testFluffyAnimals(self):
+        # A test that uses the fixtures.
+        call_some_test_code()
+```
+
+### Testing services
+
+You can use the same approach as for testing models. Strictly speaking, it becomes an integration test (because it tests a model as well), but it's easier than mocking model managers and discovers errors which a unit test would not. For really complex business behavior (beahavior in the domain model), I recommend to move it to functions/classes which don't depend on model managers, so they can be easily tested separately.
+
+### Testing views
+
+See an example in [Django tutorial 05](https://docs.djangoproject.com/en/1.8/intro/tutorial05/#test-a-view). More deatils in [testing tools](https://docs.djangoproject.com/en/1.8/topics/testing/tools/).
