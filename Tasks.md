@@ -72,7 +72,7 @@ Example:
 ## Workspace settings
 ```json
 {
-  "toolbox": "list of blocks names"
+  "toolbox": "list of blocks/categories names"
 }
 ```
 
