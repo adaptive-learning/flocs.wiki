@@ -1,6 +1,6 @@
 ## How it works
 
-Blocks are used for building code in Blockly. Every task has its own set of blocks available from which the user must construct a solution to a given problem. This set is defined in a task fixture under the section "workspace settings" using the attribute "toolbox" (see [Tasks](../Tasks#workspace-settings). The toolbox is list of strings where each string is the name of a block or category. **It is not possible to mix block names and categories names** due to some Blockly limitation.
+Blocks are used for building code in Blockly. Every task has its own set of blocks available from which the user must construct a solution to a given problem. This set is defined in a task fixture under the section "workspace settings" using the attribute "toolbox" (see [Tasks](Tasks#workspace-settings). The toolbox is list of strings where each string is the name of a block or category. **It is not possible to mix block names and categories names** due to some Blockly limitation.
 
 Some categories and more complex blocks (those with input values) are accessible through simple names defined in a file blocks.cst.js (see section [Available blocks](#available-blocks)). If you are not satisfied with predefined categories and wish to use for example just some subset of it, feel free to define your own by editing the file with name definitions (blocks.cst.js). Adding a name definition is basically adding an attribute to JS object.
 ```json
