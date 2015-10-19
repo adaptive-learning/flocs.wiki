@@ -28,7 +28,7 @@
 ## Backend tests
 
 * For backend unit testing, we use Python standard library module `unittest` and Django module `django.test` (which provides some subclasses of the standard `unittest.TestCase`, e.g. to allow for interaction with DB in isolation).
-* Name your tests with the `test_{module}.py`, where `{module}` is name of the module you are unit testing, e.g. `test_task_model.py`.
+* Name your tests with the `test_{module}.py`, where `{module}` is name of the module you are unit testing, e.g. `test_task_model.py`. (This is important for tests to be automatically discovered.)
 * Place the test file in the same directory as the tested file.
 * Read [introduction to writing and running tests in Django](https://docs.djangoproject.com/en/1.8/topics/testing/overview/).
 * For motivation for automated testing and examples of some tests, see [Django tutorial 05](https://docs.djangoproject.com/en/1.8/intro/tutorial05/).
