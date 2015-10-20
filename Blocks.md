@@ -24,6 +24,7 @@ You can even create nested categories if necessary.
     * maze_turn_right
     * maze_check_path_left
     * maze_check_path_right
+    * maze_check_path_front
 * if_category
     * controls_if
     * controls_if_else
