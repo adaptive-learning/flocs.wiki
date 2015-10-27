@@ -16,4 +16,5 @@
 ## Notes for future
 
 * [[Literature]]
-* [[Ideas]]
+* [[Ideas for Tasks]]
+* [[Ideas for Recommendations]]
