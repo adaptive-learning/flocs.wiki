@@ -83,7 +83,7 @@ Example:
   "toolbox": ["maze_move_forward", "maze_turn_left", "maze_turn_right"]
 }
 ```
-[List of blocks and categories](../Blocks)
+[List of blocks and categories](Blocks)
 
 ## Task ideas
 * colored fields, overwriting colors of the fields by blocks
