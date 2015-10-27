@@ -4,7 +4,6 @@
 * [[Tasks]]
 * [[Blocks]]
 
---
 
 ## How to
 
@@ -13,7 +12,6 @@
 * [[How to Write Tests]]
 * [[To Learn]]
 
---
 
 ## Notes for future
 
