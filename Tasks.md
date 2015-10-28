@@ -72,7 +72,8 @@ Example:
 ## Workspace settings
 ```json
 {
-  "toolbox": "list of blocks/categories names"
+  "toolbox": "list of blocks/categories names",
+  "blocksLimit": "[optional] maximum number of blocks which can be used (int)"
 }
 ```
 
@@ -80,7 +81,12 @@ Example:
 
 ```json
 {
-  "toolbox": ["maze_move_forward", "maze_turn_left", "maze_turn_right"]
+  "toolbox": [
+    "maze_move_forward",
+    "maze_turn_left",
+    "maze_turn_right"
+  ],
+  "blocksLimit": 6
 }
 ```
 [List of blocks and categories](Blocks)
