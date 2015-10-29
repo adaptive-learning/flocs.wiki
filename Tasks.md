@@ -40,7 +40,7 @@ You can preview tasks on `http://localhost:8000/task-preview` url (after calling
 ## Maze settings 
 ```json
 {
-  "grid": "2D array of square types: 0 = free space, 1 = wall, 2 = goal",
+  "grid": "2D array of square types: 0 = free space, 1 = wall, 2 = goal, 3 = red path, 4 = green path, 5 = blue path",
   "hero": {
     "position": "[x, y], indexed from zero",
     "direction": "0 = east, 1 = north, 2 = west, 3 = south"
@@ -69,6 +69,7 @@ Example:
     [1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1],
     [1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1],
     [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]],
+  "tokens": [ [4,2], [4,4], [4,6] ],
   "hero": {
     "position": [4, 1],
     "direction": 3
