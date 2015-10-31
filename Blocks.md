@@ -20,11 +20,18 @@ You can even create nested categories if necessary.
 * maze_category
     * maze_move_forward
     * maze_move_backward
-    * maze_turn_left
-    * maze_turn_right
+    * maze_turn
+    * maze_check_path
+    * maze_check_bomb
+    * maze_check_color
+
+* not present in the maze category, but available as standalone
     * maze_check_path_left
     * maze_check_path_right
     * maze_check_path_front
+    * maze_turn_left
+    * maze_turn_right
+
 * if_category
     * controls_if
     * controls_if_else
@@ -32,7 +39,7 @@ You can even create nested categories if necessary.
 
 * loops_category
     * controls_repeat – repeat give number of times
-    * controls_whileUntil – repeat while or until
+    * controls_while – repeat while
     * controls_for – for loop variable from, to and step
     * controls_forEach
     * controls_flow_statements – break, continue
