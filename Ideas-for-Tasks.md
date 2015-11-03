@@ -1,4 +1,6 @@
 * colored fields, overwriting colors of the fields by blocks
+* with possibility of overwring colors, there can be tasks that asks you to draw a particular picture
 * multiple goals
 * tokens placed around the maze - you have to catch them all before go to the goal
+* the bomb has attached a security code, which you have to find out (e.g. as a maximum number in maze or as a number of yellow fields in maze)
 * concept of enemies and guns
