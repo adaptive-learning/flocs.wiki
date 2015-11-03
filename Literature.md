@@ -1,7 +1,8 @@
 ### Student Modeling Based on Problem Solving Times
 
 * Radek Pelánek, Petr Jarušek
-* http://link.springer.com/article/10.1007%2Fs40593-015-0048-x
+* link: http://link.springer.com/article/10.1007%2Fs40593-015-0048-x
+* shorter version: [Analysis of Simple Model to Problem Solving Times](http://www.fi.muni.cz/~xpelanek/publications/its12.pdf)
 
 ##### Content
 * timing information as the only measure of student performance (as in Problem Solving Tutor)
