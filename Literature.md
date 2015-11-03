@@ -17,7 +17,28 @@
 * tip for gradual start: create estimates of problem solving times (manually or using some heuristic from the content of the task) and add several fake users to the system with these estimated solving times
 * another tip for start: fix some parameters at the beginning and start using them only after there is enough data (when the predictions of more complex model become better than the simple model with fixed parameters)
 
+-----
 
+### A Web Based Intelligent Tutoring System for Computer Programming
+
+* Butz, Hua, Maguire; 2004
+* http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=1410798
+
+##### Content
+* 29 concepts, 43 prerequisites (-> DAG)
+* student model: Bayes network (each concept is known/unknown with some probability)
+* after each concept (= reading article about the concept), student can self-report that he understands, doesn't understand or don't know (in that case, a quiz is used to determine if he understands)
+* student can freely navigate between concepts, the system just shows soft recommendation for each concept: already known, ready to learn, not ready to learn (traffic light colors)
+* already known: p(known | evidence) > 0.7
+* ready to learn: p(known | evidence) < 0.7 and all prerequisites are "already known"
+* system also can generate minimum prerequisite knowledge (sequence of concepts) for any concept which is "not ready to learn" but a student wants to learn
+
+##### Observations
+* possibility of using DAG to model concepts and their relationship
+* possibility of using Bayes network as a model of student (but the assumption of known|unknown discrete states is not met in our settings)
+* sometimes, students know what they want to learn; useful feature can be to generate a learning sequence towards a concept selected by a student (minimum prerequisite knowledge sequence)
+
+-----
 
 ### Analýza a vývoj výučbových programátorských úloh
 
@@ -29,6 +50,7 @@
 * canonical solutions
 * analysis of difficulty (what makes some tasks more difficult, e.g. length of the solution, number of conditions, recursion depth, length of Robotanik's path, number of canonical solutions)
 
+-----
 
 ### Developing Intelligent Programming Tutors for Novice Programmers
 
