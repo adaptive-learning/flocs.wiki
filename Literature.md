@@ -65,3 +65,9 @@
 
 ##### Observations
 * (clear) visualization (of algorithms, errors, etc.) is crucial
+
+-----
+
+### Articles not worth reading (for us)
+
+* Integrated Intelligent Feedback into Block Programming Environments
