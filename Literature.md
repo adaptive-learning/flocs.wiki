@@ -28,3 +28,18 @@
 * Robotanik in Problem Solving Tutor
 * canonical solutions
 * analysis of difficulty (what makes some tasks more difficult, e.g. length of the solution, number of conditions, recursion depth, length of Robotanik's path, number of canonical solutions)
+
+
+### Developing Intelligent Programming Tutors for Novice Programmers
+
+* Nelishia Pillay, 2003
+* http://dl.acm.org/citation.cfm?id=782986
+
+##### Content
+* 1:1 tutoring is ideal, but not economically feasible
+* solution: ITS, problem: usually also high cost (lack of shareable, reusable components)
+* functions of ITS (how to help a student): assist (help, give hints), show them analysis of their errors, give them suitable problems (outer loop)
+* propose generic architecture (contains e.g. visualization module, pedagogical module, ... - each module is described)
+
+##### Observations
+* (clear) visualization (of algorithms, errors, etc.) is crucial
