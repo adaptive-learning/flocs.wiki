@@ -68,6 +68,22 @@
 
 -----
 
+### Generating Hints for Programming Problems Using Intermediate Output
+
+* Barry Peddycord, Andrew Hicks, Tiffany Barnes; 2014
+* http://educationaldatamining.org/EDM2014/uploads/procs2014/long%20papers/92_EDM-2014-Full.pdf
+
+##### Content
+* worlstate (output) vs. codestate (code snapshot)
+* how to generate hint in any state (worldstate/codestate) using data of students which have successfully solved the task
+* too many codestates (-> normalization and canonization; or use worldstates)
+
+##### Observations
+* in future, we should have a hint button (and possibly, if the student is not able to solve the task for a long time, remind him of the hint button)
+* how can hints be presented in our system? (maybe: partial path to take, a block to use)
+
+-----
+
 ### Articles not worth reading (for us)
 
 * Integrated Intelligent Feedback into Block Programming Environments
