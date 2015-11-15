@@ -19,3 +19,13 @@ So if you want to know, if user is authenticated, you can call something like th
     else:
         # Do something for anonymous users.
         ...
+
+##Login
+If you would like to login user, you have to get information about user authentication. After that user can be logged in with function login(request, user):
+
+    if request.user.is_authenticated():
+        login(request, user)
+        #redirect on succesfull page
+    else:
+        #pop error message or do another stuff
+        ...
