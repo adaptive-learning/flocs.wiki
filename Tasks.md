@@ -41,7 +41,7 @@ You can preview tasks on `http://localhost:8000/task-preview` url (after calling
 ```json
 {
   "grid": "2D array of square types: 0 = free space, 1 = wall, 2 = goal, 3 = red path, 4 = green path, 5 = blue path", 6 = "pit",
-  "tokens" : "2D array of positions of tokens"
+  "tokens" : "2D array of positions of tokens",
   "hero": {
     "position": "[x, y], indexed from zero",
     "direction": "0 = east, 1 = north, 2 = west, 3 = south"
