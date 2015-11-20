@@ -49,7 +49,7 @@ Returns next task for user in the current session.
 Posts results for a single attempt of the user in the current session. Data format:
 ```json
 {
-  "task-id": 1,
+  "task-instance-id": 1,
   "attempt": 5,
   "result": {
      "solved": true,
