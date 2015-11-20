@@ -54,6 +54,7 @@ Posts results for a single attempt of the user in the current session. Data form
   "result": {
      "solved": true,
      "time": 23456
-  }  
+  },
+  "flow-report": 1
 }
 ```
