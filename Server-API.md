@@ -12,7 +12,7 @@ Returns task with given `taskId`. Example of returned task:
 
 ```json
 {
-  "id": 1,
+  "task-id": 1,
   "maze-settings": {
     "grid": [
       [1, 1, 1, 1, 1, 1, 1, 1],
@@ -45,6 +45,7 @@ Returns next task for user in the current session.
 ```json
 {
   "task-instance-id": 1,
+  "task-id": 1,
   "maze-settings": {
     "grid": [
       [1, 1, 1, 1, 1, 1, 1, 1],
