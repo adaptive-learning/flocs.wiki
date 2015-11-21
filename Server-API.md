@@ -45,24 +45,26 @@ Returns next task for user in the current session.
 ```json
 {
   "task-instance-id": 1,
-  "task-id": 1,
-  "maze-settings": {
-    "grid": [
-      [1, 1, 1, 1, 1, 1, 1, 1],
-      [1, 1, 1, 1, 1, 1, 1, 1],
-      [1, 1, 1, 1, 2, 1, 1, 1],
-      [1, 1, 1, 1, 0, 1, 1, 1],
-      [1, 0, 0, 0, 0, 1, 1, 1],
-      [1, 1, 1, 1, 1, 1, 1, 1],
-      [1, 1, 1, 1, 1, 1, 1, 1],
-      [1, 1, 1, 1, 1, 1, 1, 1]],
-    "hero": {
-      "position": [1, 4],
-      "direction": 0
+  "task" : {
+    "task-id": 1,
+    "maze-settings": {
+      "grid": [
+        [1, 1, 1, 1, 1, 1, 1, 1],
+        [1, 1, 1, 1, 1, 1, 1, 1],
+        [1, 1, 1, 1, 2, 1, 1, 1],
+        [1, 1, 1, 1, 0, 1, 1, 1],
+        [1, 0, 0, 0, 0, 1, 1, 1],
+        [1, 1, 1, 1, 1, 1, 1, 1],
+        [1, 1, 1, 1, 1, 1, 1, 1],
+        [1, 1, 1, 1, 1, 1, 1, 1]],
+      "hero": {
+        "position": [1, 4],
+        "direction": 0
+      }
+    },
+    "workspace-settings": {
+       "toolbox":  ["maze_move_forward", "maze_turn_left", "maze_turn_right"]
     }
-  },
-  "workspace-settings": {
-    "toolbox":  ["maze_move_forward", "maze_turn_left", "maze_turn_right"]
   }
 }
 ```
