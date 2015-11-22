@@ -10,6 +10,7 @@
 ### Recommendation models
 * Elo variations
 * Simple neural network model
+* Restricted Boltzmann machine (bipartite graph of neurons: one side for student, one side for task)bo
 * Evolution algorithms for improving parameters estimation (or just multi-armed bandit)
 
 
