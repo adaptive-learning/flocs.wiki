@@ -12,6 +12,7 @@
 * [[How to Write Tests]]
 * [[To Learn]]
 * [[User Management]]
+* [[Clean Architecture]]
 
 
 ## Notes for future
