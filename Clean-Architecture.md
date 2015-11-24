@@ -7,6 +7,7 @@ The main non-functional requirements for our project are:
 * easy to understand (and pleasure to read the code)
 * easy to extend (and pleasure to write the code)
 * easy to test (and really tested)
+* easy to refactor (without fear of breaking things)
 
 ## Component design
 
