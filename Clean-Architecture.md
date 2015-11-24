@@ -30,7 +30,7 @@ Services represent use-cases (TBA: good examples). They include input and output
 You should strive to put as much functionality as possible into pure functions (in the core sub-package). Pure functions depend only on their input parameters and have no side-effects. The advantage of pure functions is that they are easy to understand, easy to test and it's also easy to create new functionality by combining pure functions.
 
 #### Models
-For simplicity, we have one sub-package for all data models, both persistent and non-persistent (and also possibly some managers for persistent entities). Entities are represented by a simple class which should only represent and possibly persist the information. Nothing else. Domain logic is expressed in services and core pure functions, which both works with entities. For core functions to be pure, of course, they must not use any persistent capability that the entities might have.
+For simplicity, we have one sub-package for all data models, both persistent and non-persistent (and also possibly some managers for persistent entities). Entities are represented by a simple class which should only represent and possibly persist the information. Nothing else. Domain logic is expressed in services and core pure functions, which both work with entities. For core functions to be pure, of course, they must not use any persistent capability that the entities might have.
 
 
 ### References
