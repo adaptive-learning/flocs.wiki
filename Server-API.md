@@ -66,8 +66,8 @@ Returns next task for user in the current session.
        "toolbox":  ["maze_move_forward", "maze_turn_left", "maze_turn_right"]
     }
   },
-  "instructions:[
-    "Some instruction"
+  "instructions":[
+    "Some instructions"
   ]
 }
 ```
