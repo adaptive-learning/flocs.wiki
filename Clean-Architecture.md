@@ -1,4 +1,4 @@
-This page collects tips on how to create clean architecture.
+This page collects best practices for creating clean architecture.
 
 ## Non-functional requirements
 
@@ -13,15 +13,15 @@ The main non-functional requirements for our project are:
 
 Project components (= top-level packages, Django "apps") should follow this architecture:
 
-TBA diagram
+[[diagrams/clean-architecture.png]]
 
 Sub-package   | Description | Interface | Size
 ------------- | ----------- | --------- | ----- 
-views         | web controllers | http request, http response | as thin as possible
-management    | console controllers | command line arguments, console output | as thin as possible
-services      | use cases (procedural glue) | arguments, DB, file system |  as thin as possible
-core          | algorithms (data transformations) | pure functions | the more the better
-models        | entities and their managers | method arguments, DB | as thin as possible
+`views`       | web controllers | http request, http response | as thin as possible
+`management ` | console controllers | command line arguments, console output | as thin as possible
+`services`    | use cases (procedural glue) | arguments, DB, file system |  as thin as possible
+`core`        | algorithms (data transformations) | pure functions | the more the better
+`models`      | entities and their managers | method arguments, DB | as thin as possible
 
 #### Services
 Services represent use-cases (TBA: good examples). They include input and output (usually reading from and writing to DB, but they may also e.g. generate CSV files etc.). They should delegate all other logic besides handling input and output to pure functions in the core.
