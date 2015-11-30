@@ -83,6 +83,6 @@ Posts results for a single attempt of the user in the current session. Data form
   "attempt": 5,
   "solved": true,
   "time": 23456,
-  "flow-report": 1
+  "flow-report": 1 // 0 - UNKNOWN, 1 - DIFFICULT, 2 - RIGHT, 3 - EASY
 }
 ```
