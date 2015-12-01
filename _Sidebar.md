@@ -3,7 +3,7 @@
 * [[Server API]]
 * [[Tasks]]
 * [[Blocks]]
-
+* [[Simulations]]
 
 ## How to
 
