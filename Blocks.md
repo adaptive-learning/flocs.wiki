@@ -17,7 +17,6 @@ You can even create nested categories if necessary.
 
 * maze_category
     * maze_move_forward
-    * maze_move_backward
     * maze_turn
     * maze_check_path
     * maze_check_goal
