@@ -4,3 +4,4 @@
 * tokens placed around the maze - you have to catch them all before go to the goal
 * the bomb has attached a security code, which you have to find out (e.g. as a maximum number in maze or as a number of yellow fields in maze)
 * concept of enemies and guns
+* grid with numbers and a robot: task is to implement algorithms on the grid, e.g. the maximum-valued path from bottom to top etc. (= dynamic programming, greedy algorithms)
