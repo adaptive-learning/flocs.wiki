@@ -5,3 +5,5 @@
 * the bomb has attached a security code, which you have to find out (e.g. as a maximum number in maze or as a number of yellow fields in maze)
 * concept of enemies and guns
 * grid with numbers and a robot: task is to implement algorithms on the grid, e.g. the maximum-valued path from bottom to top etc. (= dynamic programming, greedy algorithms)
+* multiple robots, "message passing", coordination tasks 
+* moving belts (as used eg in RoboRally), use of "do nothing" action
