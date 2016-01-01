@@ -17,7 +17,7 @@
 
 ## Notes for future
 
-* [[Existing research]]
-* [[Existing systems]]
+* [[Existing Research]]
+* [[Existing Systems]]
 * [[Ideas for Tasks]]
 * [[Ideas for Recommendations]]
