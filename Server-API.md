@@ -76,13 +76,28 @@ Returns next task for user in the current session.
 
 #### `api/practice/attempt-report`
 
-Posts results for a single attempt of the user in the current session. Data format:
+Posts results for a single attempt of the user in the current session.
+
+Data format:
+```json
+{
+  "task-instance-id": "int",
+  "attempt": "int, counted from 1",
+  "solved": "bool",
+  "time": "int, number of seconds",
+  "flow-report":  "0=unknown, 1=very_difficult, 2=difficult, 3=just_right, 4=easy"
+}
+```
+
+Example:
 ```json
 {
   "task-instance-id": 1,
   "attempt": 5,
   "solved": true,
   "time": 23456,
-  "flow-report": 1 // 0 - UNKNOWN, 1 - DIFFICULT, 2 - RIGHT, 3 - EASY
+  "flow-report": 2
 }
 ```
+
+
