@@ -84,6 +84,7 @@ Data format:
   "task-instance-id": "int",
   "attempt": "int, counted from 1",
   "solved": "bool",
+  "given-up": "bool",
   "time": "int, number of seconds",
   "flow-report":  "0=unknown, 1=very_difficult, 2=difficult, 3=just_right, 4=easy"
 }
@@ -95,9 +96,9 @@ Example:
   "task-instance-id": 1,
   "attempt": 5,
   "solved": true,
+  "given-up": false,
   "time": 23456,
   "flow-report": 2
 }
 ```
-
 
