@@ -72,7 +72,11 @@ You can even create nested categories if necessary.
     * lists_setIndex
 
 * variables_category
+    * variables_set
+    * variables_get
 
 * functions_category
+
+
 
 Inspiration for new blocks: blockly maze-game (from Google), code.org
