@@ -35,7 +35,8 @@ You can even create nested categories if necessary.
     * controls_if_elseif_else
 
 * loops_category
-    * controls_repeat – repeat give number of times
+    * controls_repeat – repeat given number of times
+    * controls_repeat:10 – repeat given number of times, with prefilled `10`
     * controls_while – repeat while
     * controls_for – for loop variable from, to and step
     * controls_forEach
