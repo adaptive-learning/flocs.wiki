@@ -1,0 +1,1 @@
+To access English version when developing: `http://en.localhost:8000/`
