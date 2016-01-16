@@ -9,10 +9,12 @@
 
 * [[Development tools]]
 * [[Style Guide]]
+* [[Clean Architecture]]
 * [[How to Write Tests]]
 * [[To Learn]]
+* [[I18n and l10n]]
 * [[User Management]]
-* [[Clean Architecture]]
+
 
 
 ## Notes for future
