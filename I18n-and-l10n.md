@@ -2,4 +2,18 @@ To access English version when developing: http://en.localhost:8000/
 
 We are using `angular-translate` for frontend i18n: https://angular-translate.github.io/
 
-TODO: briefly, how to add new localized strings into the app
+Adding text key to a html template:
+`<a ui-sref="home" translate>TITLE</a>`
+
+And then provide translation in `src/common/locales/locale-*.cst.js`:
+
+```
+.constant('localeEn', {
+  LOG_IN: 'Log in',
+  TITLE: 'Adaptive programming',
+  ...
+});
+```
+
+Keep the locale files sorted by keys.
+
