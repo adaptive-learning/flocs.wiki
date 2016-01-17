@@ -1,3 +1,5 @@
+Decision: Language is determined purely from URL, no cookies, session state or browser setting is used. This is recommended e.g. by Google.
+
 To access English version when developing: http://en.localhost:8000/
 
 We are using `angular-translate` for frontend i18n: https://angular-translate.github.io/
