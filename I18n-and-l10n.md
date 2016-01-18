@@ -19,3 +19,5 @@ And then provide translation in `src/common/locales/locale-*.cst.js`:
 
 Keep the locale files sorted by keys.
 
+TBA: server side translations... (in models, in views/templates)
+
