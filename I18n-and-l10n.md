@@ -19,5 +19,5 @@ And then provide translation in `src/common/locales/locale-*.cst.js`:
 
 Keep the locale files sorted by keys.
 
-TBA: server side translations... (in models, in views/templates)
+TBA: server side translations... (in models, in views/templates) + http://django-modeltranslation.readthedocs.org/en/latest/registration.html#precautions-regarding-registration-approach
 
