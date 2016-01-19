@@ -79,7 +79,7 @@ class InstructionsTranslationOptions(translator.TranslationOptions):
     fields = ('text',)
     fallback_values = '[MISSING TRANSLATION]'
 ```
-This sets field `text` of an `InstructionsModel` as a multilingual, but we need to tell the modeltranslation library about this registration code, which is done `MODELTRANSLATION_TRANSLATION_FILES` in `settings.py`.
+This sets field `text` of an `InstructionsModel` as a multilingual, but we also need to tell the modeltranslation library about this registration code, which is done by `MODELTRANSLATION_TRANSLATION_FILES` option in `settings.py`.
 To actually change the model, you need to run `python manage.py makemigrations` followed by `python manage.py migrate`.
 
 When properly configured, the migration will create a special field for each from supported languages
