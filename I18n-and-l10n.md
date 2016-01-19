@@ -11,7 +11,7 @@ It's set such that the current path is preserved, but there is one small caveat:
 
 You can also force the current language, which may be useful for (unit) tests (or for testing in a console).
 At frontend use `flocs.locales.localesService.setLanguage`,
-at backend use `django.utils.translation.activate` (both functions take a language code as the only argument, i.e. `cs` or `en`).
+at backend use `django.utils.translation.activate` (both functions take a language code as the only argument, i.e. `'cs'` or `'en'`).
 ```
 In [1]: from django.utils.translation import activate
 In [2]: activate('cs')
