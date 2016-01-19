@@ -1,19 +1,33 @@
-Decision: Language is determined purely from URL, no cookies, session state or browser setting is used. This is recommended e.g. by Google.
+*Decision: Language is determined purely from URL, no cookies, session state nor browser setting are used. This approach is friendly to search engines and obeys the "explicit is better than implicit" rule. It is recommended e.g. by Google.*
 
-To access English version when developing: http://en.localhost:8000/
+## How to test localization
 
-## Frontend I18N
+Language is determined automatically from URL.
+The domains for languages are set in `LANGUAGE_DOMAINS` dictionary in `flocs.settings.py`.
+During development you can access Czech localization at [http://localhost:8000/](http://localhost:8000/)
+and English localization at http://en.localhost:8000/
+(You can switch easily switch between the two by a language dropdown button in the menu.
+It's set such that the current path is preserved, but there is one small caveat: if you have been logged, Django will require you to log again for a different domain.)
 
-We are using `angular-translate` for frontend i18n: https://angular-translate.github.io/
+You can also force the current language, which may be useful for (unit) tests (or for testing in a console).
+At frontend use `flocs.locales.localesService.setLanguage`,
+at backend use `django.utils.translation.activate` (both functions take a language code as the only argument, i.e. `cs` or `en`).
+```
+In [1]: from django.utils.translation import activate
+In [2]: activate('cs')
+```
 
-Adding text key to a html template:
+## Frontend
+
+We are using [angular-translate](https://angular-translate.github.io/) for frontend localization.
+For i18n in templates, just type a translation key (which may be the wanted text in English) and add `translate` directive to the element containing the text.
+
 `<a ui-sref="home" translate>TITLE</a>`
 
-For parameters, use `translate` filter: `<input placeholder="{{'USER.USERNAME' | translate}}"/>`
+If the translated text is not alone in the template, you must wrap the text into a `<span translate>` element.
+If you need to translate text in parameters, use `translate` filter: `<input placeholder="{{'USERNAME' | translate}}"/>`.
 
-## Frontend L10N
-
-And then provide translation in `src/common/locales/locale-*.cst.js`:
+Then provide translations in `src/common/locales/locale-*.cst.js`. Keep the locale files sorted by keys.
 
 ```
 .constant('localeEn', {
@@ -23,7 +37,27 @@ And then provide translation in `src/common/locales/locale-*.cst.js`:
 });
 ```
 
-Keep the locale files sorted by keys.
+*(Note: If the translated text is short (a few words), the key should match the English translation. Currently, we are using capitalized keys, but the other possibility we might discuss and use instead is to only capitalize the keys which are different from the English translation (because the text is long) and this approach would enable to omit English translations for the non-capitalized keys as the key is used if the translation is not found.)*
+
+If you need some advanced features, such as pluralization or interpolation, look in the [angular-translate user guide](http://angular-translate.github.io/docs/#/guide).
+
+## Blockly
+
+Blockly uses slightly different approach to the localization, it requires that the messages it are stored in global `Blockly.Msg` object, which maps keys to translated text.
+Both English and Czech versions are created in `frontend/src/common/locales/blockly-messages.srv.js`.
+There are two factories: `enBlocklyMessages` and `csBlocklyMessages` and they are mostly copies of the original Blockly message files, our additions are at the bottoms of the factories:
+
+```
+  messages = {}
+  ...
+  messages.MAZE_CHECK_COLOR = 'robot %1 na políčku %2 barvy';
+  messages.MAZE_CHECK_PATH = "je cesta %1";
+  messages.MAZE_MOVE_FORWARD = 'krok vpřed';
+  ...
+  return messages;
+```
+
+For consistency, we use these message factories (and not the angular-translate) for all Blockly messages, e.g. texts in new blocks defined in `flocs.workspace.blocklyService` and toolbox categories names in `flocs.workspace.blocksXml`.
 
 ## Backend I18N
 
@@ -64,5 +98,8 @@ Out[4]: 'Úkolem hry je dostat robota k truhle s pokladem.'
 In [5]: InstructionsModel.objects.first().text_en
 Out[5]: 'Your task is to get the robot to the treasure box.'
 ```
+
+
+TBA: blockly (both i18n and l10n), server side messages (use Django gettext)
 
 
