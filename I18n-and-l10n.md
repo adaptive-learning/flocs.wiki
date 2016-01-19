@@ -44,7 +44,7 @@ If you need some advanced features, such as pluralization or interpolation, look
 ## Blockly
 
 Blockly uses slightly different approach to the localization, it requires that the messages it are stored in global `Blockly.Msg` object, which maps keys to translated text.
-Both English and Czech versions are created in `frontend/src/common/locales/blockly-messages.srv.js`.
+Both English and Czech versions are created in `src/common/locales/blockly-messages.srv.js`.
 There are two factories: `enBlocklyMessages` and `csBlocklyMessages` and they are mostly copies of the original Blockly message files, our additions are at the bottoms of the factories:
 
 ```
@@ -59,9 +59,12 @@ There are two factories: `enBlocklyMessages` and `csBlocklyMessages` and they ar
 
 For consistency, we use these message factories (and not the angular-translate) for all Blockly messages, e.g. texts in new blocks defined in `flocs.workspace.blocklyService` and toolbox categories names in `flocs.workspace.blocksXml`.
 
-## Backend I18N
+## Backend
 
-TBA: server side translations... (in models, in views/templates) + http://django-modeltranslation.readthedocs.org/en/latest/registration.html#precautions-regarding-registration-approach
+Django contains support for localization of texts in templates and in code using popular gettext tool.
+As we have a fat client, there was no need to do that so far and there may never be the need for that, but if there is, you can read how to do it in [Django documentation](https://docs.djangoproject.com/en/1.8/topics/i18n/translation/).
+
+
 
 Register a field as multilingual:
 ```python
@@ -99,7 +102,6 @@ In [5]: InstructionsModel.objects.first().text_en
 Out[5]: 'Your task is to get the robot to the treasure box.'
 ```
 
-
-TBA: blockly (both i18n and l10n), server side messages (use Django gettext)
+http://django-modeltranslation.readthedocs.org/en/latest/registration.html#precautions-regarding-registration-approach
 
 
