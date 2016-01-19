@@ -41,7 +41,7 @@ Then provide translations in `src/common/locales/locale-*.cst.js`. Keep the loca
 
 If you need some advanced features, such as pluralization or interpolation, look in the [angular-translate user guide](http://angular-translate.github.io/docs/#/guide).
 
-## Blockly
+### Blockly
 
 Blockly uses slightly different approach to the localization, it requires that the messages it are stored in global `Blockly.Msg` object, which maps keys to translated text.
 Both English and Czech versions are created in `src/common/locales/blockly-messages.srv.js`.
@@ -63,10 +63,13 @@ For consistency, we use these message factories (and not the angular-translate) 
 
 Django contains support for localization of texts in templates and in code using popular gettext tool.
 As we have a fat client, there was no need to do that so far and there may never be the need for that, but if there is, you can read how to do it in [Django documentation](https://docs.djangoproject.com/en/1.8/topics/i18n/translation/).
+However, we need *multilingual models*.
 
+### Multilingual models
+Multilingual models are models with a field which content depend on a user language, e.g. task titles and instruction texts.
+We have decide not to create these multilingual fields manually, but to use [modeltranslation](http://django-modeltranslation.readthedocs.org/) library.
+This library uses non-invasive registration approach (interceptor pattern), which means that to set a field as a multilingual, the model source code is not changed at all. Example of a registration:
 
-
-Register a field as multilingual:
 ```python
 from modeltranslation import translator
 from .instructions_model import InstructionsModel
@@ -76,18 +79,13 @@ class InstructionsTranslationOptions(translator.TranslationOptions):
     fields = ('text',)
     fallback_values = '[MISSING TRANSLATION]'
 ```
+This sets field `text` of an `InstructionsModel` as a multilingual, but we need to tell the modeltranslation library about this registration code, which is done `MODELTRANSLATION_TRANSLATION_FILES` in `settings.py`.
+To actually change the model, you need to run `python manage.py makemigrations` followed by `python manage.py migrate`.
 
-## Backend L10N
-```
-"model": "practice.instructionsmodel",
-"fields": {
-    "flow_factor": 255,
-    "text_en": "Your task is to get the robot to the treasure box.",
-    "text_cs": "Úkolem hry je dostat robota k truhle s pokladem."
-}
-```
+When properly configured, the migration will create a special field for each from supported languages
+(specified by `LANGUAGES` option in `settings.py`, currently Czech and English),
+so there will be fields `text_cs`, `text_en` and there will also be `text` getter which takes into account the current language:
 
-Language is determined automatically from the request current language:
 ```
 In [1]: InstructionsModel.objects.first().text
 Out[1]: 'Your task is to get the robot to the treasure box.'    
@@ -102,6 +100,16 @@ In [5]: InstructionsModel.objects.first().text_en
 Out[5]: 'Your task is to get the robot to the treasure box.'
 ```
 
-http://django-modeltranslation.readthedocs.org/en/latest/registration.html#precautions-regarding-registration-approach
+Translations can be provided in a fixture as follows:
+```
+"model": "practice.instructionsmodel",
+"fields": {
+    "flow_factor": 255,
+    "text_en": "Your task is to get the robot to the treasure box.",
+    "text_cs": "Úkolem hry je dostat robota k truhle s pokladem."
+}
+```
+
+The registration approach can be a little bit tricky and it's important that registered models only contain model data and model related logic (see [modeltranslations docs](http://django-modeltranslation.readthedocs.org/en/latest/registration.html#precautions-regarding-registration-approach) for details).
 
 
