@@ -62,7 +62,7 @@ For consistency, we use these message factories (and not the angular-translate) 
 ## Backend
 
 Django contains support for localization of texts in templates and in code using popular gettext tool.
-As we have a fat client, there was no need to do that so far and there may never be the need for that, but if there is, you can read how to do it in [Django documentation](https://docs.djangoproject.com/en/1.8/topics/i18n/translation/).
+As we have a fat client, there has been no need to do that so far and there may never be the need for that, but if there is, you can read how to do it in [Django documentation](https://docs.djangoproject.com/en/1.8/topics/i18n/translation/).
 However, we need *multilingual models*.
 
 ### Multilingual models
