@@ -9,6 +9,8 @@ We are using `angular-translate` for frontend i18n: https://angular-translate.gi
 Adding text key to a html template:
 `<a ui-sref="home" translate>TITLE</a>`
 
+For parameters, use `translate` filter: `<input placeholder="{{'USER.USERNAME' | translate}}"/>`
+
 ## Frontend L10N
 
 And then provide translation in `src/common/locales/locale-*.cst.js`:
