@@ -16,7 +16,12 @@ TODO: tools for continuous integration
 
 ## Staging
 
-If you want permissions to stage and publish new versions on the Adaptive Learning server, tell Tom about it. (You need an account on the server and also you need to add the production and staging remotes to your local repository.) Then you simply run
+The purpose of the staging step is to test the new version in the setting as close as possible to the production setting (which differs a lot from the development setting, e.g. different database and minification of JS).
+
+If you want permissions to stage and publish new versions on the Adaptive Learning server, tell Tom about it. (You need an account on the server and also you need to add the production and staging remotes to your local repository.)
+
+
+To publish the new version to the staging, run:
 
 ```
 git push staging
@@ -24,14 +29,17 @@ git push staging
 
 There is a [deploy script](https://github.com/effa/flocs/blob/master/deploy.sh) in our repository which specifies what will be run on the server after the push.
 
-Staging version can be publicly accessed at http://staging.flocs.thran.cz/
-
-Before going to the next step, it should be tested that everything works as expected on the server.
+Staging version can be publicly accessed at http://staging.flocs.thran.cz/. Before going to the next step, it should be tested that everything works as expected on the server.
 
 
 ## Production
 
-The same as for staging, publish by `git push production`. The public URL is http://flocs.thran.cz/ for Czech localization and http://en.flocs.thran.cz/ for English localization.
+To publish the new version to the production, run:
+```
+git push production
+```
+
+The public URL is http://flocs.thran.cz/ for Czech localization and http://en.flocs.thran.cz/ for English localization.
 
 ## Logs
 TBA
