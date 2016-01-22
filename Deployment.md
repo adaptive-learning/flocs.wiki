@@ -16,7 +16,7 @@ TODO: tools for continuous integration
 
 ## Staging
 
-If you want permissions to stage and publish new versions on the Adaptive Learning serve, tell Tom about it. (You need an account on the server and also you need to add the production and staging remotes to your local repository.) Then you simply run
+If you want permissions to stage and publish new versions on the Adaptive Learning server, tell Tom about it. (You need an account on the server and also you need to add the production and staging remotes to your local repository.) Then you simply run
 
 ```
 git push staging
