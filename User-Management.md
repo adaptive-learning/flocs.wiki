@@ -18,6 +18,8 @@ def get_next_task(request):
     return JsonResponse(task)
 ```
 
+If you need to know, if the current user is lazy or not, you can use `lazysignup.utils.is_lazy_user` function (ant there is also `@require_nonlazy_user` annotation).
+
 ----
 
 TODO: rework user management (both code and this wiki)
