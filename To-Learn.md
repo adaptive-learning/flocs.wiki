@@ -24,7 +24,7 @@ Architecture
 * [The Clean Architecture in Python [video]](https://www.youtube.com/watch?v=DJtef410XaM)
 * [Hoist Your I/O [video]](https://www.youtube.com/watch?v=PBQN62oUnN8)
 * [Data Shovel With a Future [video]](https://www.youtube.com/watch?v=Z_pJxBxR5ec)
-* [Python Design Patterns [video](https://www.youtube.com/watch?v=Er5K_nR5lDQ)
+* [Python Design Patterns [video]](https://www.youtube.com/watch?v=Er5K_nR5lDQ)
 
 
 Recommender Systems
