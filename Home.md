@@ -2,6 +2,7 @@ Goals 2016
 ----------
 
 - interpretable skill and progress
+- user statistics, admin statistics
 - gorgeous UI
 - engaging story and theme
 - promotion + data
