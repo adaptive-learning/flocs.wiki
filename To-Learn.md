@@ -13,6 +13,7 @@ Blockly
 
 Python
 ------
+* [Loop like a native: while, for, iterators, generators](http://pyvideo.org/video/1758/loop-like-a-native-while-for-iterators-genera) [video]
 * [A Python Æsthetic: Beauty and Why I Python](https://www.youtube.com/watch?v=PBQN62oUnN8) [video]
 
 Django
@@ -36,3 +37,7 @@ Recommender Systems
 Analysis
 --------
 * [Pandas From The Ground Up](https://www.youtube.com/watch?v=5JnMutdy6Fw) [video]
+
+Git and GitHub
+--------------
+* ...
