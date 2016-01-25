@@ -35,4 +35,5 @@ For simplicity, we have one sub-package for all data models, both persistent and
 
 
 ### References
-[The Clean Architecture in Python (video)](https://www.youtube.com/watch?v=DJtef410XaM)
+* [The Clean Architecture in Python (video)](https://www.youtube.com/watch?v=DJtef410XaM)
+* other: [To Learn: Architecture](https://github.com/effa/flocs/wiki/To-Learn#architecture)
