@@ -1,4 +1,5 @@
 To Explore (try and make notes):
+* https://studio.code.org/
 * LightBot http://lightbot.com/ (intuitive on tablet, tested on 5-years old child)
 * Robozzle http://www.robozzle.com/ (~ Robotanik = ligtbot + colors, enabling difficult tasks with recursion)
 * several online courses on Coursera, Udacity, EdX, ...
