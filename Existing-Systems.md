@@ -19,6 +19,10 @@ To Explore (try and make notes):
 
 -----
 
+## KIBO: Programming robots with wooden blocks
+* [short promo video](https://www.youtube.com/watch?v=e0hxDPkWSgU)
+* [article in The Economist](http://www.economist.com/news/science-and-technology/21660077-how-teach-computer-science-nursery-school-no-assembler-required)
+
 ## [Project Euler](https://projecteuler.net/)
 
 List of several hundreds of problems with one correct answer (e.g. number) and answer checker.
