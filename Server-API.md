@@ -102,3 +102,17 @@ Example:
 }
 ```
 
+======
+
+## Feedback
+
+#### `api/feedback/add`
+
+POST params:
+* text
+* email
+
+Result
+* success
+* error-message (if success is False)
+
