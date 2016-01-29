@@ -34,6 +34,15 @@ Recommender Systems
 * ...
 
 
+Machine Learning
+----------------
+* recurrent neural networks:
+  * [Deep Knowledge Tracing](http://arxiv.org/pdf/1506.05908)
+  * https://github.com/chrispiech/DeepKnowledgeTracing
+  * http://karpathy.github.io/2015/05/21/rnn-effectiveness/
+  * [A Critical Review of Recurrent Neural Networks for Sequence Learning](http://arxiv.org/pdf/1506.00019v2.pdf)
+  * https://github.com/nicodjimenez/lstm
+
 Analysis
 --------
 * [Pandas From The Ground Up](https://www.youtube.com/watch?v=5JnMutdy6Fw) [video]
