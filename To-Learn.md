@@ -41,3 +41,7 @@ Analysis
 Git and GitHub
 --------------
 * ...
+
+Gamification
+------------
+* For the win : how game thinking can revolutionize your business (Kevin Werbach) [book, FI library]; (or online course: https://www.coursera.org/learn/gamification)
