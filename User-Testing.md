@@ -1,6 +1,8 @@
 ## Closely watched users
 
 #### Subject 1 [29. 1. 2016]
+Characteristic: over 70 years old man, nearly without programming experience (last 50 years, but he remembers punched cards), basic computer skill.
+
 * he didn't know what to do (what is the purpose of the toolbox, what he should do with the maze, ...)
 * he completely ignored the instructions
 * even the first task was probably too difficult for him (he needed about 4 attempts to solve it)
