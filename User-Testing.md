@@ -14,3 +14,16 @@ Characteristic: over 70 years old man, nearly without programming experience (la
 * at one point there was a bug and the program ignored his "Run" clicks (and after the reload, he was given different task)
 * he was not sure about the robot orientation and ask me several times which direction is meant by "Step forward"
 * he was not able to recognize the "treasure chest" icon in the "not at the field with [treasue chest]" block
+
+#### Subject 2 [31. 1. 2016]
+Characteristic: 55 years old man, without any programming experience but technically skilled thinking.
+
+* he read the instructions, but the information about robot getting to the treasure box was pretty clear without the instruction
+* he understood principle of creating program but didn't know how to construct it (failed to understand drag and drop)
+* was clicking on everything
+* tried to move robot by clicking on the blocks
+* put blocks on each other, next to each other, but connected them only after advice
+* he thought the program triggers by connecting blocks instead of clicking on RUN
+* he put blocks for turning in the row without "move forward" and thought the robot will move that way
+* didn't understand that the "move forward" will move the robot in the direction of its head
+* absolutely cannot watch both maze and highlighting blocks at the same time when programme is triggered
