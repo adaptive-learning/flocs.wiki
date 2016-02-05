@@ -13,6 +13,20 @@ It is also possible to define a category directly in the toolbox, where you can 
 ```
 You can even create nested categories if necessary.
 
+## Blocks Order
+* maze_move_forward
+* maze_turn
+* controls_repeat [task can specified controls_repeat:10]
+* controls_while
+* maze_check_goal
+* maze_check_path
+* maze_check_color
+* controls_if
+* controls_if_else
+* logic_operation
+* functions [task can then specify which functions will be available]
+* variables [includes both variables_set and variables_get, ideally enable to specify predefined list of variables for each task] + number + plus [???] / read and compare color? [maybe this is better for text programming..?]
+
 ## Available blocks
 
 * maze_category
