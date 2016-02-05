@@ -16,6 +16,6 @@ It will output the simulation to the standard output (in human readable format) 
                         Limit on maximum number of task instances of the
                         simulated session.
   --max-time MAX_TIME   Limit on maximum solving time of the simulated
-                        session.
+                        session in seconds.
   --plot                Show plot of the simulation after it's finished.
 ```
