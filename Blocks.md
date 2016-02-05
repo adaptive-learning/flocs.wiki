@@ -16,7 +16,7 @@ You can even create nested categories if necessary.
 ## Blocks Order
 * maze_move_forward
 * maze_turn
-* controls_repeat [task can specified controls_repeat:10]
+* controls_repeat [task can specify controls_repeat:10]
 * controls_while
 * maze_check_goal
 * maze_check_path
