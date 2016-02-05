@@ -17,8 +17,7 @@ You can even create nested categories if necessary.
 * maze_move_forward
 * maze_turn
 * controls_repeat [task can specify controls_repeat:10]
-* controls_while
-* maze_check_goal
+* controls_while, maze_check_goal
 * maze_check_path
 * maze_check_color
 * controls_if
