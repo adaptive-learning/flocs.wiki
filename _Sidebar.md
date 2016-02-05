@@ -4,6 +4,7 @@
 * [[Tasks]]
 * [[Blocks]]
 * [[Simulations]]
+* [[Front-end architecture and functioning]]
 
 ## How to
 
