@@ -13,6 +13,7 @@ Returns task with given `taskId`. Example of returned task:
 ```json
 {
   "task-id": 1,
+  "name": "Three steps forward",
   "maze-settings": {
     "grid": [
       [1, 1, 1, 1, 1, 1, 1, 1],
@@ -47,6 +48,7 @@ Returns next task for user in the current session.
   "task-instance-id": 1,
   "task" : {
     "task-id": 1,
+    "name": "Three steps forward",
     "maze-settings": {
       "grid": [
         [1, 1, 1, 1, 1, 1, 1, 1],
@@ -115,4 +117,3 @@ POST params:
 Result
 * success
 * error-message (if success is False)
-
