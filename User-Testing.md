@@ -27,3 +27,9 @@ Characteristic: 55 years old man, without any programming experience but technic
 * he put blocks for turning in the row without "move forward" and thought the robot will move that way
 * didn't understand that the "move forward" will move the robot in the direction of its head
 * absolutely cannot watch both maze and highlighting blocks at the same time when programme is triggered
+
+#### Subject 3 [8. 2. 2016]
+Characteristic: 20 years old lady, without previous programming experience
+
+* robot direction is very confusing for her (robot should be shown from the top)
+* she tried to click to the start block instead of Run button to run the program
