@@ -73,6 +73,21 @@ Returns next task for user in the current session.
   ]
 }
 ```
+======
+
+#### `api/practice/task/{taskId}`
+
+Returns specific task for user in the current session.
+It's similar to `api/practice/next-task/` except that it returns requested task, not a task chosen by the system.
+It's also similar to `api/tasks/get-task/{taskId}`, but adds user-specific informations, such as task instance ID and instructions.
+
+```json
+{
+  "task-instance-id": "int",
+  "task" : "task object",
+  "instructions": "list of instructions"
+}
+```
 
 ======
 
@@ -103,6 +118,8 @@ Example:
   "flow-report": 2
 }
 ```
+
+
 
 ======
 
