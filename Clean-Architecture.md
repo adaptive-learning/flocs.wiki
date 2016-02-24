@@ -24,6 +24,17 @@ Sub-package   | Description | Interface | Size
 `core`        | algorithms (data transformations) | pure functions | the more the better
 `models`      | entities and their managers | method arguments, DB | as thin as possible
 
+#### Views
+TBA ...
+
+* single responsibility: parse the request, call a correct service, create a response from the result
+* no other logic
+* from its code (and docstrings) it needs to be immediately clear how to use it for communication from the client (what it expects, how the response looks like)
+
+#### Management
+TBA
+
+
 #### Services
 Services represent use-cases (TBA: good examples). They include input and output (usually reading from and writing to DB, but they may also e.g. generate CSV files etc.). They should delegate all other logic besides handling input and output to pure functions in the core.
 
