@@ -29,6 +29,7 @@ TBA ...
 
 * single responsibility: parse the request, call a correct service, create a response from the result
 * no other logic
+* no side-effects (e.g. if it's possible, they should not write to DB, this should happen only in services)
 * from its code (and docstrings) it needs to be immediately clear how to use it for communication from the client (what it expects, how the response looks like)
 
 #### Management
