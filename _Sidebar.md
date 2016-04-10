@@ -1,5 +1,6 @@
 ## Documentation
 
+* [[System Behavior Specification]]
 * [[Server API]]
 * [[Tasks]]
 * [[Blocks]]
