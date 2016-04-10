@@ -5,8 +5,8 @@ This document specifies expected system behavior. The primary usage of the speci
 
 1. I should solve the first task in less then 1 minute, no matter how low is my initial skill (and without any advice or explanations from other people).
 2. If I click to the "Easier task", the next task is easier.
-3. If I am an experienced programmer I get tasks with loops and conditions already during the first session.
-4. If I am an experienced programmer I don't get any long boring easy task.
+3. If I my initial skill is high, I get tasks with loops and conditions already during the first session.
+4. If I my initial skill is high, I don't get any long boring easy task.
 
 ------
 ### TODO
