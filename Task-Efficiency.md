@@ -21,7 +21,7 @@ This non-personalized model suffers from several problems. Of course, one of the
 
 `efficiency = personalized difficulty - personalized time`
 
-*Personalized difficulty* is captured by the ELO model by comparing the task difficulty and student skill vectors (it's an opposite of *flow*). Similarly there are models for estimating solving times for given student.
+*Personalized difficulty* is captured by the ELO model by comparing the task difficulty and student skill vectors (it's an opposite of *flow*). Similarly there are models for estimating solving times for given student (see e.g. papers about Problem Solving Tutor).
 
 ### Important notes
 * The logistic model for task solving times has one component (slope) which possibly already captures the similar concept as is the efficiency described in this article.
