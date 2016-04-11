@@ -4,7 +4,7 @@ Ideas about how can we compute task efficiency.
 
 The basic idea is that the time to solve the task is composed of two portions: the efficient time of solving (mostly thinking about how to solve it) and the inefficient time (building the solution you already know is correct, it just includes many blocks so it takes some time). (Of course, it's a simplified model.)
 
-In other words, for fixed difficulty, some tasks takes more time to solve - and these are the less efficient. The high-level formula is `solving time = difficulty + inefficiency` and if we define `efficiency` as `-inefficiency`, we get:
+In other words, for fixed difficulty, some tasks takes more time to solve - and these are the less efficient. The high-level formula is `solving time = difficulty + inefficiency` and if we define `efficiency = -inefficiency`, we get:
 
 `efficiency = difficulty - solving time`
 
@@ -17,8 +17,12 @@ To make the high-level formula work, we need to transform the difficulty and sol
 
 This results in `efficiency` being a random variable with mean 0 and standard deviation √(2). For scoring, a sigmoid may be applied to bound the efficiency score to the (0, 1) interval.
 
-But we might want to go a step further and use a personalized estimate of the efficiency:
+This non-personalized model suffer from several problems. Of course, one of the problem is that it's non-personalized, while the efficiency might clearly differ for different students. But another problem is it's offline nature (computing mean and standard deviation of all solving times) and also such a simple estimation of time is not population invariant, in particular the estimate will be lower the the true median for more difficult tasks, because only already skilled users will be presented to these difficult tasks. For these reasons, we might want want to go a step further and use an online personalized estimate of the efficiency:
 
 `efficiency = personalized difficulty - personalized time`
 
-*Personalized difficulty* is captured by the ELO model by comparing the task difficulty and student skill vectors (it's an opposite of *flow*). Similarly there are models for estimating solving times for given student. Note that the logistic model for task solving time has one component (slope) which possibly already captures the similar concept as is the efficiency described in this article.
+*Personalized difficulty* is captured by the ELO model by comparing the task difficulty and student skill vectors (it's an opposite of *flow*). Similarly there are models for estimating solving times for given student.
+
+### Important notes
+* The logistic model for task solving times has one component (slope) which possibly already captures the similar concept as is the efficiency described in this article.
+* Rather than being another criterion for recommendation, the efficiency itself might be already part of the *flow* and the *flow* should be the single metric for "what is best for the user" (if I am in the state of the flow, sure that the task I am solving is efficient). In this view, flow should be (nearly) the only metric to optimize against ("nearly" because of the "exploration vs. exploitation" tradeoff, we might want to do not only what is good for the single user, but also what is "good for the system", which is in turn good for all users).
