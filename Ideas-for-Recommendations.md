@@ -10,7 +10,7 @@
 ### Recommendation criteria (for scoring formula)
 * time since the last solution
 * flow estimate and/or student-task difficulty estimate
-* task efficiency (how much the student will learn by solving the task)
+* [[task efficiency]] (how much the student will learn by solving the task)
 
 ### Recommendation models
 * Elo variations
