@@ -4,7 +4,7 @@ Ideas about how can we compute task efficiency.
 
 The basic idea is that the time to solve the task is composed of two portions: the efficient time of solving (mostly thinking about how to solve it) and the inefficient time (building the solution you already know is correct, it just includes many blocks so it takes some time). (Of course, it's a simplified model.)
 
-In other words, for fixed difficulty, some tasks takes more time to solve - and these are the less efficient. The high-level formula is `solving time = difficulty + inefficiency` and if we define `efficiency = -inefficiency`, we get:
+In other words, for fixed difficulty, some tasks take more time to solve - and these are the less efficient. The high-level formula is `solving time = difficulty + inefficiency` and if we define `efficiency = -inefficiency`, we get:
 
 `efficiency = difficulty - solving time`
 
