@@ -1,13 +1,26 @@
 ### To Read
 * Elo systém a modelování času řešení (Libor Vaněk, DP na FI)
+* Application of time decay functions and Elo system in student modeling (Pelanek, 2014)
+* Modeling students' memory for application in adaptive educational systems (Pelanek, 2015)
+* http://www.fi.muni.cz/adaptivelearning/?a=publications
 
 -----
 
-### Student Modeling Based on Problem Solving Times
+### Applications of the Elo rating system in adaptive educational systems
+Radek Pelánek, 2016, [pdf](http://www.sciencedirect.com/science/article/pii/S036013151630080X)
 
-* Radek Pelánek, Petr Jarušek
-* link: http://link.springer.com/article/10.1007%2Fs40593-015-0048-x
-* shorter version: [Analysis of Simple Model to Problem Solving Times](http://www.fi.muni.cz/~xpelanek/publications/its12.pdf)
+##### Content
+* description of Elo and its variants, e.g. multiple parameters, uncertainty, solving times
+* comparison to other skill/difficulty estimation methods
+
+##### Observations
+* Elo has advantages over other models for skill estimation - it's simple, flexible, online and achieves reasonably good performance (x IRT assumes constant skill; BKT and PFA are difficult to use in the online setting)
+* there are several variants of ELO which work with solving time - basic idea: skill/difficulty parameters denote the expected time for the user to solve an average task (and the expected time the task will be solved by an average student), for details see references in the article
+* we use uncertainty function for difficulty updates, maybe we should also use (another) uncertainty function for skill update. For a new user the uncertainty is high, so update should be high - but unlike difficulties, skills are assumed to change forever, so the uncertainty should not converge to zero. It can also work with time from the last update, for inspiration see Klinkenberg, 2011.
+
+### Student Modeling Based on Problem Solving Times
+Radek Pelánek, Petr Jarušek, [full version](http://link.springer.com/article/10.1007%2Fs40593-015-0048-x),
+[shorter version](http://www.fi.muni.cz/~xpelanek/publications/its12.pdf) (Analysis of Simple Model to Problem Solving Times)
 
 ##### Content
 * timing information as the only measure of student performance (as in Problem Solving Tutor)
