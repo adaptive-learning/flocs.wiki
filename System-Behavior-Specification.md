@@ -8,6 +8,7 @@ This document specifies expected system behavior. The primary usage of the speci
 3. If my initial skill is high, I get tasks with loops and conditions already during the first session.
 4. If my initial skill is high, I don't get any long boring easy task.
 5. If I report task as 'hard', I don't get any new blocks and the next task is not harder than the last one.
+6. If I get a new block, it should be required to solve the next task.
 
 ------
 ### TODO
