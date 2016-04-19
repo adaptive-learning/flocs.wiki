@@ -1,6 +1,7 @@
 ## Documentation
 
 * [[System Behavior Specification]]
+* [[Terminology]]
 * [[Server API]]
 * [[Tasks]]
 * [[Blocks]]
