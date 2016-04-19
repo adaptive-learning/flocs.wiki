@@ -9,9 +9,11 @@ To Be Defined:
 - concepts of a student determine her skill
 - concepts of a task determine its difficulty
 - division:
-  - block concepts (forward, turn, repeat, while, etc.)
+  - block concepts (forward, turn, repeat block, while block, etc.)
   - game concepts (maze, workspace, run, block limit, colors, pits, tokens)
   - other suggestions: nested loops, bias (general problem solving concept)
+  - binary (block, game) vs. continuous (loops, nested loops, problem solving, ...)?
+
 
 #### Time-difficulty
 - definition: *log-time of the solving time of given task if solved by an average user*
