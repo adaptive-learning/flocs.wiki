@@ -4,9 +4,6 @@
 * click on "Give me easier task" button 
 * click on hint button
 
-### Terms (semantic)
-* task difficulty = average log-time of the task if would be solved by all users in the system (the group invariance property is important)
-
 ### Recommendation criteria (for scoring formula)
 * time since the last solution
 * flow estimate and/or student-task difficulty estimate
