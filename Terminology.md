@@ -5,7 +5,7 @@ To Be Defined:
 * skill
 
 #### Concept
-- ?? features of both students and tasks which determine the solving process
+- ?? a feature of both students and tasks which influence the solving process
 - concepts of a student determine her skill
 - concepts of a task determine its difficulty
 - division:
