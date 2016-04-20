@@ -15,6 +15,14 @@ To Be Defined:
   - binary (block, game) vs. continuous (loops, nested loops, problem solving, ...)?
 
 
+#### Concept strength
+- TODO: define properly
+- ?? for both tasks and students, how much is the concept learnt or which level of mastery of this concept the task requires
+- interpretation for student:
+  - ~ -1 ... the concept is not learnt yet
+  - ~ 0 ... the concept is ready to learn
+  - ~ +1 ... the concept is already mastered
+
 #### Time-difficulty
 - definition: *log-time of the solving time of given task if solved by an average user*
 - the group invariance property is important
