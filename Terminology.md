@@ -23,6 +23,14 @@ To Be Defined:
   - ~ 0 ... the concept is ready to learn
   - ~ +1 ... the concept is already mastered
 
+#### Flow
+- TODO: define properly (for given student s and task t)
+- interpretation:
+  - ~ -1 ... too difficult task (leading to frustration)
+  - ~  0 ... optimally difficult task (leading to flow)
+  - ~ +1 ... too easy task (leading to boredom)
+
+
 #### Time-difficulty
 - definition: *log-time of the solving time of given task if solved by an average user*
 - the group invariance property is important
