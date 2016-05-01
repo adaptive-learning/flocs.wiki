@@ -3,6 +3,7 @@ The purpose of this page is to make sure we all know and agree on the semantics 
 To Be Defined:
 * flow, flow-difficulty, task (in)efficiency
 * skill
+* credits, levels
 
 #### Concept
 - ?? a feature of both students and tasks which influence the solving process
