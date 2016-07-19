@@ -1,7 +1,59 @@
+User Management
+===============
+
+There are, in some sense, four different types of users in the system.
+
+| Model name     | Project | What is does | 
+|----------------|---------|--------------|
+| User           | Django | Default basic user representation. |
+| AnonymousUser  | Django | Represents a user that is not authenticated in any way. Cannot be used to track single real user. |
+| LazyUser       | django-lazysignup | Similar to AnonymousUser, but with the possibility to keep track of the user. |
+| UserSocialAuth | Python&nbsp;Social&nbsp;Auth  | Represents user authenticated through 3rd parties like Google and Facebook. |
+
+In the frontend, there is only one representation of user. It is based on User model and is extended with two extra fields to store information from lazy user and social user.
+
+
+Where to get a user instance
+----------------------------
+
+User and AnonymousUser are passed as `user` attribute of HTTP request received in Django views. Since AnonymousUser implements [User interface](https://docs.djangoproject.com/en/1.9/ref/contrib/auth/#user-model), it is safe to use all User methods and access User attributes. Both LazyUser and UserSocialAuth require an instance of User that is associated to them. Therefore, you can access LazyUser or UserSocialAuth by supplying associated User instance from request.
+
+Enforcing user authentication and authorization
+-----------------------------------------------
+
+Do not forget to enforce authentication and authorization on **both frontend and backend**.
+
+### Backend
+TODO: How to do it on backend + example
+
+TODO: Custom decorator that does not do redirects.
+
+### Frontend
+There is custom accessService with checks for user authentication and permissions. These methods return promise that is resolved in case the condition is satisfied or rejected otherwise. To use accessService first define a state for the URL you wish to be protected. Then add `resolve` property (see [$stateProvider](http://angular-ui.github.io/ui-router/site/#/api/ui.router.state.$stateProvider)) with some of the accessService methods.
+
+The enforcing itself is done by listening to `$stateChangeError` events. In case of authentication, current behaviour is to display login modal. If the modal is dismissed (no login made) 401 error page is displayed. For authorisation violation the 403 error page is displayed right away.
+
+The following example will require a user to be authenticated (lazy user is not enough) before accessing the URL `/profile`.
+```JavaScript
+.state('profile', {
+      url: '/profile',
+      templateUrl: 'profile/profile.tpl.html',
+      controller: 'profileCtrl',
+      data: {
+          titleTraslationKey: 'PROFILE'
+      },
+      resolve: {
+        access: function(accessService) {
+          return accessService.isAuthenticated();
+        },
+      }
+    })
+```
+
 Lazy Signup
 -----------
 
-Lazy signup allows to abstract from authenticated and hopefully-soon-signed-up users. As an example where is this behavior useful, consider the practice session: we want a user to start the practice without forcing them to sign up before, but we also want to record their progress and save it if they sign up after/during the practice session.
+Lazy signup allows to abstract from authenticated and hopefully-soon-signed-up users. As an example where is this behaviour useful, consider the practice session: we want a user to start the practice without forcing them to sign up before, but we also want to record their progress and save it if they sign up after/during the practice session.
 
 We are using [django-lazysignup](http://django-lazysignup.readthedocs.org/) package.
 When you want to abstract some controller (Django view) from lazy users, use `@allow_lazy_user` annotation.
@@ -20,40 +72,13 @@ def get_next_task(request):
 
 If you need to know, if the current user is lazy or not, you can use `lazysignup.utils.is_lazy_user` function (ant there is also `@require_nonlazy_user` annotation).
 
-----
 
-TODO: rework user management (both code and this wiki)
+Social user
+-----------
+TODO: social user
 
-----
+TODO: how to set-up application secrets in private-settings
 
-# Page is under heavy construction :D
-#User Management
-Section is focused on work with django.user class.
-
-
-## Django user overview
-Django user itself has few informational fields like firstname, lastname adn email. User also has password and username field used for authentication.
-
-## Authentication in web request
-If you would like to get information about user, django provide session in request, which you can get by calling:
-
-    request.user
-
-So if you want to know, if user is authenticated, you can call something like that: 
-
-    if request.user.is_authenticated():
-        # Do something for authenticated users.
-        ...
-    else:
-        # Do something for anonymous users.
-        ...
-
-##Login
-If you would like to login user, you have to get information about user authentication. After that user can be logged in with function login(request, user):
-
-    if request.user.is_authenticated():
-        login(request, user)
-        #redirect on succesfull page
-    else:
-        #pop error message or do another stuff
-        ...
+Frontend user object
+--------------------
+TODO: describe user object used in frontend (fields and their semantics)
