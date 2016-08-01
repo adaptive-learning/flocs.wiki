@@ -24,9 +24,27 @@ Enforcing user authentication and authorization
 Do not forget to enforce authentication and authorization on **both frontend and backend**.
 
 ### Backend
-TODO: How to do it on backend + example
+To enforce users to be authenticated and have proper authorization, you can use custom decorators `@login_required` and `@staff_member_required` in your views. If you want to allow lazy users see [lazy signup](#lazy_signup) section.
 
-TODO: Custom decorator that does not do redirects.
+`@login_required` decorator requires a user to be properly authenticated in the system. Right now, that can be either through username and password or through 3rd party providers, Google and Facebook. Not even lazy user are not sufficient. The following snippet shows usage of this decorator.
+```python
+from user.decorators import login_required
+
+@login_required
+def get_student_statistics(request):
+    # code in this view can safely assume there is a user logged in
+    your code here...
+```
+
+`@staff_member_required` decorator requires a user to be set as active and also requires a user to be member of staff (having `is_staff` attribute set to `True`). However, it does not explicitly disallow unauthenticated users form accessing the given view. If there happens to be a lazy user, who is also a member of staff, then he satisfies all requirements placed by this decorator. The snippet below shows example usage of this decorator.
+```python
+from user.decorators import staff_member_required
+
+@staff_member_required
+def get_admin_stats(request):
+    # code in this view can safely assume there is a staff member accessing this view
+    your code here...
+```
 
 ### Frontend
 There is custom accessService with checks for user authentication and permissions. These methods return promise that is resolved in case the condition is satisfied or rejected otherwise. To use accessService first define a state for the URL you wish to be protected. Then add `resolve` property (see [$stateProvider](http://angular-ui.github.io/ui-router/site/#/api/ui.router.state.$stateProvider)) with some of the accessService methods. The available methods are following.
@@ -54,7 +72,7 @@ The following example will require a user to be fully authenticated (lazy user i
     })
 ```
 
-Lazy Signup
+Lazy Signup <a name="lazy_signup"></a>
 -----------
 
 Lazy signup allows to abstract from authenticated and hopefully-soon-signed-up users. As an example where is this behaviour useful, consider the practice session: we want a user to start the practice without forcing them to sign up before, but we also want to record their progress and save it if they sign up after/during the practice session.
@@ -79,9 +97,15 @@ If you need to know, if the current user is lazy or not, you can use `lazysignup
 
 Social user
 -----------
-TODO: social user
+Social users are those authenticated through 3rd party provides of OAuth, currently Google and Facebook. Social users are somewhat similar to lazy users in implementation. They are stored independently and they are associated to exactly one Django User instance. Usually, you will only have to deal with associated Django user and not social users them selves.
 
-TODO: how to set-up application secrets in private-settings
+To have social login available, it is necessary to set up application credentials for both Google and Facebook. These credentials are application key and application secret. Both can be found in administration pages, https://console.developers.google.com for Google and https://developers.facebook.com/apps for Facebook. These credentials then has to be inserted in private settings file (see [[Private Settings]]).
+
+### Google project settings
+The project has to have Google+ API enabled and has to have authorised redirect URIs set. The redirect URI is of form `protocol://hostname/social/complete/google-oauth2/`. Note that all the hosts that the application is going to be deployed at has to be entered.
+
+### Facebook app settings
+The project has to be set as public, is has to have Facebook login 'product' added and all the valid OAuth redirect URIs has to be set in Facebook login settings. The redirect URI is of form `protocol://hostname/social/complete/facebook/`. Note that all the hosts that the application is going to be deployed at has to be entered.
 
 Frontend user object
 --------------------
