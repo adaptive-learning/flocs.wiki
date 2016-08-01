@@ -17,6 +17,7 @@
 * [[To Learn]]
 * [[I18n and l10n]]
 * [[User Management]]
+* [[Private Settings]]
 * [[Deployment]]
 
 
